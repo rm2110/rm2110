@@ -33,7 +33,7 @@
 
 ---
 
-### 🧩 Research Interests  
+### 🧩 Interests  
 
 - Deep Neural Architectures (CNNs, RNNs, Transformers)  
 - Generative Models (LLMs, Diffusion, VAE, GANs)  
