@@ -1,4 +1,4 @@
-<h1 align="center">👋 Hey there, I'm Rishi J Mahajan!</h1>
+<h1 align="center"> Hey there, I'm Rishi J Mahajan!</h1>
 
 <p align="center">
   <b>Deep Learning & Generative AI Enthusiast | Data Science | Machine Learning</b>
@@ -6,18 +6,18 @@
 
 ---
 
-### 🧠 About Me  
+### About Me  
 
-- 🤖 Passionate about **Deep Learning**, **Generative AI**, and **Applied Machine Learning**  
-- 📊 Skilled in **Data Science**, **Model Development**, and **Data-Driven Problem Solving**  
-- 💡 Currently exploring **LLMs**, **Diffusion Models**, and **AI-driven automation**  
-- 🧮 Comfortable working with **Python**, **TensorFlow**, **PyTorch**, **NumPy**, **Pandas**, and **Scikit-Learn**  
-- 🌱 I love blending **mathematical intuition** with **real-world data applications**
-- 💻 Experienced in **MERN** and **Frontend development**, building user-friendly and scalable web applications
+- Passionate about **Deep Learning**, **Generative AI**, and **Applied Machine Learning**  
+- Skilled in **Data Science**, **Model Development**, and **Data-Driven Problem Solving**  
+- Currently exploring **LLMs**, **Diffusion Models**, and **AI-driven automation**  
+- Comfortable working with **Python**, **TensorFlow**, **PyTorch**, **NumPy**, **Pandas**, and **Scikit-Learn**  
+- I love blending **mathematical intuition** with **real-world data applications**
+- Experienced in **MERN** and **Frontend development**, building user-friendly and scalable web applications
 
 ---
 
-### ⚙️ Tech Stack  
+### Tech Stack  
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=anaconda,tensorflow,sklearn,pytorch,opencv" />
@@ -33,7 +33,7 @@
 
 ---
 
-### 🧩 Interests  
+### Interests  
 
 - Deep Neural Architectures (CNNs, RNNs, Transformers)  
 - Generative Models (LLMs, Diffusion, VAE, GANs)  
@@ -43,7 +43,7 @@
 
 ---
 
-### 📈 GitHub Insights  
+### GitHub Insights  
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=rm2110&show_icons=true&theme=radical" height="160"/>
@@ -52,7 +52,7 @@
 
 ---
 
-### 🌐 Connect With Me  
+### Connect With Me  
 
 <p align="center">
   <a href="https://www.linkedin.com/in/rishi-j-mahajan-0486ba369/" target="_blank">
